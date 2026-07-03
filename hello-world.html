@@ -84,6 +84,37 @@
       text-align: center;
     }
 
+    .nav {
+      position: fixed;
+      top: 22px;
+      left: 50%;
+      z-index: 5;
+      display: flex;
+      gap: 8px;
+      padding: 8px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(8, 17, 31, 0.66);
+      backdrop-filter: blur(16px);
+      transform: translateX(-50%);
+    }
+
+    .nav a {
+      min-height: 36px;
+      padding: 0 14px;
+      border-radius: 999px;
+      color: var(--ink);
+      background: transparent;
+      box-shadow: none;
+      font-size: 0.9rem;
+      font-weight: 800;
+    }
+
+    .nav a[aria-current="page"] {
+      color: #06101d;
+      background: var(--ink);
+    }
+
     .badge {
       display: inline-flex;
       align-items: center;
@@ -238,10 +269,15 @@
         first impression.
       </p>
       <div class="actions" aria-label="Page actions">
-        <a href="#" onclick="return false;">Say Hello</a>
-        <a class="secondary" href="#" onclick="return false;">Look Fancy</a>
+        <a href="about.html">Explore About</a>
+        <a class="secondary" href="contact.html">Contact</a>
       </div>
     </section>
   </main>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="hello-world.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
 </body>
 </html>
